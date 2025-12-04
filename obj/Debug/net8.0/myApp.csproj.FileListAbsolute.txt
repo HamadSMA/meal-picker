@@ -1,0 +1,14 @@
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.AssemblyInfoInputs.cache
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.AssemblyInfo.cs
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.csproj.CoreCompileInputs.cache
+/Users/hamadalaslani/Desktop/myApp/bin/Debug/net8.0/myApp
+/Users/hamadalaslani/Desktop/myApp/bin/Debug/net8.0/myApp.deps.json
+/Users/hamadalaslani/Desktop/myApp/bin/Debug/net8.0/myApp.runtimeconfig.json
+/Users/hamadalaslani/Desktop/myApp/bin/Debug/net8.0/myApp.dll
+/Users/hamadalaslani/Desktop/myApp/bin/Debug/net8.0/myApp.pdb
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.dll
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/refint/myApp.dll
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.pdb
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/myApp.genruntimeconfig.cache
+/Users/hamadalaslani/Desktop/myApp/obj/Debug/net8.0/ref/myApp.dll
