@@ -1,0 +1,5 @@
+/Users/hamadalaslani/Desktop/myApp/out/myApp
+/Users/hamadalaslani/Desktop/myApp/out/myApp.dll
+/Users/hamadalaslani/Desktop/myApp/out/myApp.deps.json
+/Users/hamadalaslani/Desktop/myApp/out/myApp.runtimeconfig.json
+/Users/hamadalaslani/Desktop/myApp/out/myApp.pdb
